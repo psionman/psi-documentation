@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Sphinx &#8212; Documentation  documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/bootstrap-sphinx.css?v=4468db6d" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=c0f4ece3" />
+    <script src="_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <link rel="icon" href="_static/favicon.ico"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Netlify" href="netlify.html" />
+    <link rel="prev" title="Documentation" href="index.html" />
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1'>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script type="text/javascript" src="_static/js/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="_static/js/jquery-fix.js"></script>
+<script type="text/javascript" src="_static/bootstrap-3.4.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="_static/bootstrap-sphinx.js"></script>
+
+  </head><body>
+
+  <div id="navbar" class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+        <!-- .btn-navbar is used as the toggle for collapsed navbar content -->
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".nav-collapse">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">
+          Documentation</a>
+        <span class="navbar-text navbar-version pull-left"><b></b></span>
+      </div>
+
+        <div class="collapse navbar-collapse nav-collapse">
+          <ul class="nav navbar-nav">
+            
+            
+              <li class="dropdown globaltoc-container">
+  <a role="button"
+     id="dLabelGlobalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="index.html">Site <b class="caret"></b></a>
+  <ul class="dropdown-menu globaltoc"
+      role="menu"
+      aria-labelledby="dLabelGlobalToc"><p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#basic-conf-py">Basic conf.py</a></li>
+<li class="toctree-l1"><a class="reference internal" href="netlify.html">Netlify</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyter_sphinx.html">Jupyter-Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rest_text.html">Restructured Text</a></li>
+<li class="toctree-l1"><a class="reference internal" href="markdown.html">Markdown</a></li>
+<li class="toctree-l1"><a class="reference internal" href="latex.html">LaTeX</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jekyll.html">Jekyll Utilities</a></li>
+</ul>
+</ul>
+</li>
+              
+                <li class="dropdown">
+  <a role="button"
+     id="dLabelLocalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="#">Page <b class="caret"></b></a>
+  <ul class="dropdown-menu localtoc"
+      role="menu"
+      aria-labelledby="dLabelLocalToc"><ul>
+<li><a class="reference internal" href="#">Sphinx</a><ul>
+<li><a class="reference internal" href="#installing-sphinx">Installing Sphinx</a></li>
+<li><a class="reference internal" href="#start-a-sphinx-project">Start a Sphinx project</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#basic-conf-py">Basic conf.py</a><ul>
+<li><a class="reference internal" href="#use-css-with-sphinx">Use css with Sphinx</a></li>
+<li><a class="reference internal" href="#themes">Themes</a></li>
+</ul>
+</li>
+</ul>
+</ul>
+</li>
+              
+            
+            
+              
+                
+  <li>
+    <a href="index.html" title="Previous Chapter: Documentation"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Documentation</span>
+    </a>
+  </li>
+  <li>
+    <a href="netlify.html" title="Next Chapter: Netlify"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">Netlify &raquo;</span>
+    </a>
+  </li>
+              
+            
+            
+            
+            
+              <li class="hidden-sm">
+<div id="sourcelink">
+  <a href="_sources/sphinx.md.txt"
+     rel="nofollow">Source</a>
+</div></li>
+            
+          </ul>
+
+          
+            
+<form class="navbar-form navbar-right" action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+          
+        </div>
+    </div>
+  </div>
+
+<div class="container">
+  <div class="row">
+      <div class="col-md-3">
+        <div id="sidebar" class="bs-sidenav" role="complementary"><ul>
+<li><a class="reference internal" href="#">Sphinx</a><ul>
+<li><a class="reference internal" href="#installing-sphinx">Installing Sphinx</a></li>
+<li><a class="reference internal" href="#start-a-sphinx-project">Start a Sphinx project</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#basic-conf-py">Basic conf.py</a><ul>
+<li><a class="reference internal" href="#use-css-with-sphinx">Use css with Sphinx</a></li>
+<li><a class="reference internal" href="#themes">Themes</a></li>
+</ul>
+</li>
+</ul>
+
+  <li>
+    <a href="index.html" title="Previous Chapter: Documentation"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Documentation</span>
+    </a>
+  </li>
+  <li>
+    <a href="netlify.html" title="Next Chapter: Netlify"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">Netlify &raquo;</span>
+    </a>
+  </li>
+<div id="sourcelink">
+  <a href="_sources/sphinx.md.txt"
+     rel="nofollow">Source</a>
+</div>
+<form action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+        </div>
+      </div>
+    <div class="body col-md-9 content" role="main">
+      
+  <section id="sphinx">
+<h1>Sphinx<a class="headerlink" href="#sphinx" title="Link to this heading">¶</a></h1>
+<p><a class="reference external" href="https://www.sphinx-doc.org/en/master/usage/quickstart.html">Sphinx</a> is a a documentation builder that creates html documents from Restructured  or Markdown text.</p>
+<section id="installing-sphinx">
+<h2>Installing Sphinx<a class="headerlink" href="#installing-sphinx" title="Link to this heading">¶</a></h2>
+<ol>
+<li><p>Install</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>-U<span class="w"> </span>Sphinx
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+<section id="start-a-sphinx-project">
+<h2>Start a Sphinx project<a class="headerlink" href="#start-a-sphinx-project" title="Link to this heading">¶</a></h2>
+<ol>
+<li><p>Navigate to your <em>docs</em> directory and enter:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sphinx-quickstart
+</pre></div>
+</div>
+<p>Sphinx will then run through the questions it needs a to create the project.</p>
+</li>
+<li><p>Various modules to install</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>recommonmark<span class="w"> </span><span class="o">&amp;&amp;</span>
+pip<span class="w"> </span>install<span class="w"> </span>sphinx-markdown-tables<span class="w"> </span><span class="o">&amp;&amp;</span>
+pip<span class="w"> </span>install<span class="w"> </span>sphinx-copybutton<span class="w"> </span><span class="o">&amp;&amp;</span>
+pip<span class="w"> </span>install<span class="w"> </span>sphinx-bootstrap-theme<span class="w"> </span><span class="o">&amp;&amp;</span>
+pip<span class="w"> </span>install<span class="w"> </span>guzzle_sphinx_theme<span class="w"> </span><span class="o">&amp;&amp;</span>
+pip<span class="w"> </span>install<span class="w"> </span>jupyter-sphinx
+<span class="c1"># pip install pylons-sphinx-themes</span>
+<span class="c1"># pip install mozilla-sphinx-theme</span>
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+</section>
+<section id="basic-conf-py">
+<h1>Basic conf.py<a class="headerlink" href="#basic-conf-py" title="Link to this heading">¶</a></h1>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># -- Imports -----------------------------------------------------------------</span>
+
+<span class="kn">from</span> <span class="nn">recommonmark.parser</span> <span class="kn">import</span> <span class="n">CommonMarkParser</span>
+<span class="kn">import</span> <span class="nn">sphinx_bootstrap_theme</span>
+<span class="kn">import</span> <span class="nn">os</span><span class="o">,</span> <span class="nn">re</span>
+<span class="kn">import</span> <span class="nn">clipboard</span>
+
+<span class="c1"># -- Get version -------------------------------------------------------------</span>
+
+<span class="n">version_string</span> <span class="o">=</span> <span class="s1">&#39;&#39;</span>
+<span class="n">VERSION_FILE</span><span class="o">=</span><span class="s2">&quot;versions.md&quot;</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">VERSION_FILE</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f_version</span><span class="p">:</span>
+    <span class="n">version_string</span> <span class="o">=</span> <span class="n">f_version</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="n">VSRE</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;^__version__ = [&#39;</span><span class="se">\&quot;</span><span class="s2">]([^&#39;</span><span class="se">\&quot;</span><span class="s2">]*)[&#39;</span><span class="se">\&quot;</span><span class="s2">]&quot;</span>
+<span class="n">mo</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">VSRE</span><span class="p">,</span> <span class="n">version_string</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">M</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">mo</span><span class="p">:</span>
+    <span class="n">version_string</span> <span class="o">=</span> <span class="n">mo</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+
+
+<span class="c1"># -- Project information -----------------------------------------------------</span>
+
+<span class="n">project</span> <span class="o">=</span> <span class="s1">&#39;&lt;project name&gt;&#39;</span>
+<span class="n">copyright</span> <span class="o">=</span> <span class="s1">&#39;202x, Jeff Watkins&#39;</span>
+<span class="n">author</span> <span class="o">=</span> <span class="s1">&#39;Jeff Watkins&#39;</span>
+<span class="n">release</span> <span class="o">=</span> <span class="n">version_string</span>
+<span class="n">html_favicon</span> <span class="o">=</span> <span class="s1">&#39;favicon.ico&#39;</span>
+
+
+<span class="c1"># -- General configuration ---------------------------------------------------</span>
+
+<span class="n">html_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">sep</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="s1">&#39;build&#39;</span><span class="p">,</span> <span class="s1">&#39;html&#39;</span><span class="p">,</span> <span class="s1">&#39;index.html&#39;</span><span class="p">])</span>
+<span class="n">local_index_page</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;source&#39;</span><span class="p">,</span> <span class="n">html_path</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="nb">len</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">)</span>
+<span class="n">clipboard</span><span class="o">.</span><span class="n">copy</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="nb">len</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">))</span>
+<span class="n">html_favicon</span> <span class="o">=</span> <span class="s1">&#39;favicon.ico&#39;</span>
+
+<span class="n">extensions</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;recommonmark&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;sphinx_markdown_tables&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;sphinx_copybutton&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">source_parsers</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;.md&#39;</span><span class="p">:</span> <span class="s1">&#39;recommonmark.parser.CommonMarkParser&#39;</span><span class="p">,}</span>
+<span class="n">source_suffix</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">&#39;.rst&#39;</span><span class="p">:</span> <span class="s1">&#39;restructuredtext&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;.txt&#39;</span><span class="p">:</span> <span class="s1">&#39;markdown&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;.md&#39;</span><span class="p">:</span> <span class="s1">&#39;markdown&#39;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="n">numfig</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">exclude_patterns</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="c1"># -- Options for HTML output -------------------------------------------------</span>
+
+<span class="n">html_theme</span> <span class="o">=</span> <span class="s1">&#39;bootstrap&#39;</span>
+<span class="n">html_theme_path</span> <span class="o">=</span> <span class="n">sphinx_bootstrap_theme</span><span class="o">.</span><span class="n">get_html_theme_path</span><span class="p">()</span>
+
+<span class="n">html_static_path</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;_static&#39;</span><span class="p">]</span>
+
+<span class="n">html_css_files</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;css/custom.css&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+<p>To pick up version</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># version.py</span>
+
+<span class="n">__version__</span> <span class="o">=</span> <span class="s1">&#39;0.0.0&#39;</span>
+</pre></div>
+</div>
+<section id="use-css-with-sphinx">
+<h2>Use css with Sphinx<a class="headerlink" href="#use-css-with-sphinx" title="Link to this heading">¶</a></h2>
+<ol>
+<li><p>In <em>conf.py</em></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">html_static_path</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;_static&#39;</span><span class="p">]</span>
+<span class="n">html_css_files</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;css/custom.css&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+</li>
+<li><p>Create <em>…/build/html/_static/css/custom.css</em></p>
+<div class="highlight-css notranslate"><div class="highlight"><pre><span></span><span class="nt">h1</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="mi">28</span><span class="kt">px</span><span class="p">;</span>
+<span class="w">    </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">green</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nt">h2</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="mi">22</span><span class="kt">px</span><span class="p">;</span>
+<span class="w">    </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">green</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nt">h3</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="mi">18</span><span class="kt">px</span><span class="p">;</span>
+<span class="w">    </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">green</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nt">a</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="kc">darkgreen</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</li>
+</ol>
+<!-- ## conf.py
+1. Imports
+    ```python
+    # -- Imports -----------------------------------------------------------------
+
+    from recommonmark.parser import CommonMarkParser
+    import sphinx_bootstrap_theme
+    import os
+    ```
+1. General configuration
+    ```python
+    # -- General configuration ---------------------------------------------------
+
+    html_path = os.sep.join(['build', 'html', 'index.html'])
+    local_index_page = os.getcwd().replace('source', html_path)
+    print(local_index_page)
+
+    extensions = [
+        'recommonmark',
+        'sphinx_markdown_tables',
+        'sphinx_copybutton',
+    ]
+
+    source_parsers = {'.md': 'recommonmark.parser.CommonMarkParser',}
+    source_suffix = {
+        '.rst': 'restructuredtext',
+        '.txt': 'markdown',
+        '.md': 'markdown',
+    }
+
+    numfig = True
+    ```
+1. Bootstrap Theme
+    ```python
+    html_theme = 'bootstrap'
+    html_theme_path = sphinx_bootstrap_theme.get_html_theme_path()
+    ```
+
+1. To remove blank pages from LaTeX documents:
+
+    in *conf.py*:
+    ```python
+    latex_elements = { 'classoptions': ',openany,oneside'}
+    ``` --></section>
+<section id="themes">
+<h2>Themes<a class="headerlink" href="#themes" title="Link to this heading">¶</a></h2>
+<ol>
+<li><p>Read The Docs</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">html_theme</span> <span class="o">=</span> <span class="s2">&quot;sphinx_rtd_theme&quot;</span>
+</pre></div>
+</div>
+</li>
+<li><p>Bootstrap</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>sphinx_bootstrap_theme
+</pre></div>
+</div>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">sphinx_bootstrap_theme</span>
+<span class="o">...</span>
+<span class="n">html_theme</span> <span class="o">=</span> <span class="s1">&#39;bootstrap&#39;</span>
+<span class="n">html_theme_path</span> <span class="o">=</span> <span class="n">sphinx_bootstrap_theme</span><span class="o">.</span><span class="n">get_html_theme_path</span><span class="p">()</span>
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+</section>
+
+
+    </div>
+      
+  </div>
+</div>
+<footer class="footer">
+  <div class="container">
+    <p class="pull-right">
+      <a href="#">Back to top</a>
+      
+    </p>
+    <p>
+        &copy; Copyright 2025, Jeff Watkins. Version: 0.0.5.<br/>
+      Created using <a href="http://sphinx-doc.org/">Sphinx</a> 7.3.7.<br/>
+    </p>
+  </div>
+</footer>
+  </body>
+</html>

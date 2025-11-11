@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Markdown &#8212; Documentation  documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/bootstrap-sphinx.css?v=4468db6d" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=c0f4ece3" />
+    <script src="_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <link rel="icon" href="_static/favicon.ico"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="LaTeX" href="latex.html" />
+    <link rel="prev" title="Restructured Text" href="rest_text.html" />
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1'>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script type="text/javascript" src="_static/js/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="_static/js/jquery-fix.js"></script>
+<script type="text/javascript" src="_static/bootstrap-3.4.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="_static/bootstrap-sphinx.js"></script>
+
+  </head><body>
+
+  <div id="navbar" class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+        <!-- .btn-navbar is used as the toggle for collapsed navbar content -->
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".nav-collapse">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">
+          Documentation</a>
+        <span class="navbar-text navbar-version pull-left"><b></b></span>
+      </div>
+
+        <div class="collapse navbar-collapse nav-collapse">
+          <ul class="nav navbar-nav">
+            
+            
+              <li class="dropdown globaltoc-container">
+  <a role="button"
+     id="dLabelGlobalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="index.html">Site <b class="caret"></b></a>
+  <ul class="dropdown-menu globaltoc"
+      role="menu"
+      aria-labelledby="dLabelGlobalToc"><p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="sphinx.html">Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sphinx.html#basic-conf-py">Basic conf.py</a></li>
+<li class="toctree-l1"><a class="reference internal" href="netlify.html">Netlify</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyter_sphinx.html">Jupyter-Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rest_text.html">Restructured Text</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Markdown</a></li>
+<li class="toctree-l1"><a class="reference internal" href="latex.html">LaTeX</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jekyll.html">Jekyll Utilities</a></li>
+</ul>
+</ul>
+</li>
+              
+                <li class="dropdown">
+  <a role="button"
+     id="dLabelLocalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="#">Page <b class="caret"></b></a>
+  <ul class="dropdown-menu localtoc"
+      role="menu"
+      aria-labelledby="dLabelLocalToc"><ul>
+<li><a class="reference internal" href="#">Markdown</a><ul>
+<li><a class="reference internal" href="#internal-links">Internal links</a></li>
+<li><a class="reference internal" href="#external-links">External links</a></li>
+<li><a class="reference internal" href="#images">Images</a><ul>
+<li><a class="reference internal" href="#to-adjust-size-of-image">To adjust size of image</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tables">Tables</a></li>
+</ul>
+</li>
+</ul>
+</ul>
+</li>
+              
+            
+            
+              
+                
+  <li>
+    <a href="rest_text.html" title="Previous Chapter: Restructured Text"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Restructured Text</span>
+    </a>
+  </li>
+  <li>
+    <a href="latex.html" title="Next Chapter: LaTeX"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">LaTeX &raquo;</span>
+    </a>
+  </li>
+              
+            
+            
+            
+            
+              <li class="hidden-sm">
+<div id="sourcelink">
+  <a href="_sources/markdown.md.txt"
+     rel="nofollow">Source</a>
+</div></li>
+            
+          </ul>
+
+          
+            
+<form class="navbar-form navbar-right" action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+          
+        </div>
+    </div>
+  </div>
+
+<div class="container">
+  <div class="row">
+      <div class="col-md-3">
+        <div id="sidebar" class="bs-sidenav" role="complementary"><ul>
+<li><a class="reference internal" href="#">Markdown</a><ul>
+<li><a class="reference internal" href="#internal-links">Internal links</a></li>
+<li><a class="reference internal" href="#external-links">External links</a></li>
+<li><a class="reference internal" href="#images">Images</a><ul>
+<li><a class="reference internal" href="#to-adjust-size-of-image">To adjust size of image</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tables">Tables</a></li>
+</ul>
+</li>
+</ul>
+
+  <li>
+    <a href="rest_text.html" title="Previous Chapter: Restructured Text"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Restructured Text</span>
+    </a>
+  </li>
+  <li>
+    <a href="latex.html" title="Next Chapter: LaTeX"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">LaTeX &raquo;</span>
+    </a>
+  </li>
+<div id="sourcelink">
+  <a href="_sources/markdown.md.txt"
+     rel="nofollow">Source</a>
+</div>
+<form action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+        </div>
+      </div>
+    <div class="body col-md-9 content" role="main">
+      
+  <section id="markdown">
+<h1>Markdown<a class="headerlink" href="#markdown" title="Link to this heading">¶</a></h1>
+<p>See <a class="reference external" href="https://www.sphinx-doc.org/en/master/usage/markdown.html">Sphinx pages</a></p>
+<p>Good document on <a class="reference external" href="https://www.markdownguide.org/basic-syntax">best practices</a></p>
+<p>To install</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>recommonmark
+</pre></div>
+</div>
+<p>If necessary</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>sphinx-markdown-tables
+</pre></div>
+</div>
+<section id="internal-links">
+<h2>Internal links<a class="headerlink" href="#internal-links" title="Link to this heading">¶</a></h2>
+<ol class="simple">
+<li><p>If the link is to a heading on this page, lower-case and hyphenise the heading to create the link, e.g.</p></li>
+</ol>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[Get directory from path](#get-directory-from-a-file-path)
+...
+## Get directory from a file path
+</pre></div>
+</div>
+<ol class="simple">
+<li><p>If the heading is on another page in the same document</p></li>
+</ol>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[Get directory from path](instruction.html#get-directory-from-a-file-path)
+</pre></div>
+</div>
+<ol class="simple">
+<li><p>To create an arbitrary link</p></li>
+</ol>
+<p>source:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="o">[</span>text<span class="w"> </span>to<span class="w"> </span>display<span class="o">](</span><span class="c1">#name-of-link)</span>
+</pre></div>
+</div>
+<p>target:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&lt;span<span class="w"> </span><span class="nv">id</span><span class="o">=</span><span class="s2">&quot;name-of-link&quot;</span>&gt;&lt;/span&gt;
+</pre></div>
+</div>
+</section>
+<section id="external-links">
+<h2>External links<a class="headerlink" href="#external-links" title="Link to this heading">¶</a></h2>
+<p>source:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="o">[</span>text<span class="w"> </span>to<span class="w"> </span>display<span class="o">](</span>name_of_page.html#name-of-link<span class="o">)</span>
+</pre></div>
+</div>
+<p>target:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&lt;span<span class="w"> </span><span class="nv">id</span><span class="o">=</span><span class="s2">&quot;name-of-link&quot;</span>&gt;&lt;/span&gt;
+</pre></div>
+</div>
+</section>
+<section id="images">
+<h2>Images<a class="headerlink" href="#images" title="Link to this heading">¶</a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>!<span class="o">[</span>Alt<span class="w"> </span>text<span class="o">](</span>images/image_file.png<span class="o">)</span>
+</pre></div>
+</div>
+<p>Might have to give path to images directory</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>![Fauna not started](../../html/_images/fauna_not_started.png)
+</pre></div>
+</div>
+<p>To centre the image</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&lt;img<span class="w"> </span><span class="nv">src</span><span class="o">=</span><span class="s2">&quot;_images/registration.png&quot;</span><span class="w"> </span><span class="nv">alt</span><span class="o">=</span><span class="s2">&quot;Registration&quot;</span><span class="w"> </span><span class="nv">width</span><span class="o">=</span><span class="s2">&quot;400&quot;</span><span class="w"> </span><span class="nv">class</span><span class="o">=</span><span class="s2">&quot;centred&quot;</span>&gt;
+</pre></div>
+</div>
+<p>add this to <em>/build/html/_static/css/custom.css</em></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>.centred<span class="w"> </span><span class="o">{</span>
+<span class="w">    </span>display:<span class="w"> </span>block<span class="p">;</span>
+<span class="w">    </span>margin-left:<span class="w"> </span>auto<span class="p">;</span>
+<span class="w">    </span>margin-right:<span class="w"> </span>auto<span class="p">;</span>
+<span class="w">    </span>width:<span class="w"> </span><span class="m">50</span>%<span class="p">;</span>
+<span class="w">  </span><span class="o">}</span>
+</pre></div>
+</div>
+<p>(might have to add to <em>/source/_static/css/custom.css</em>)</p>
+<section id="to-adjust-size-of-image">
+<h3>To adjust size of image<a class="headerlink" href="#to-adjust-size-of-image" title="Link to this heading">¶</a></h3>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&lt;img<span class="w"> </span><span class="nv">src</span><span class="o">=</span><span class="s2">&quot;_images/image_file.png&quot;</span><span class="w"> </span><span class="nv">alt</span><span class="o">=</span><span class="s2">&quot;Alt text&quot;</span><span class="w"> </span><span class="nv">width</span><span class="o">=</span><span class="s2">&quot;300&quot;</span>&gt;
+</pre></div>
+</div>
+<p>(The file needs to be in <em>html/_images</em>)</p>
+</section>
+</section>
+<section id="tables">
+<h2>Tables<a class="headerlink" href="#tables" title="Link to this heading">¶</a></h2>
+<p>(Set up tables in conf.py.)</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="p">|</span>To<span class="w"> </span>obtain<span class="p">|</span>Use<span class="p">|</span>Centred<span class="p">|</span>Numbers<span class="p">|</span>
+<span class="p">|</span><span class="w"> </span>---<span class="w"> </span><span class="p">|</span><span class="w"> </span>---<span class="w"> </span><span class="p">|</span><span class="w"> </span>:---:<span class="w"> </span><span class="p">|</span><span class="w"> </span>---:<span class="p">|</span>
+<span class="p">|</span>Two<span class="w"> </span>decimal<span class="w"> </span>places<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="o">{</span>:.2d<span class="o">}</span><span class="p">|</span>Y<span class="p">|</span><span class="m">300</span><span class="p">|</span>
+<span class="p">|</span>Right<span class="w"> </span>fill<span class="w"> </span><span class="m">20</span><span class="w"> </span>spaces<span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="o">{</span>:&lt;<span class="m">20</span><span class="o">}</span><span class="p">|</span>N<span class="p">|</span><span class="m">24</span><span class="p">|</span>
+</pre></div>
+</div>
+<p>Produces:</p>
+<table border="1" class="docutils">
+<thead>
+<tr>
+<th>To obtain</th>
+<th>Use</th>
+<th style="text-align: center;">Centred</th>
+<th style="text-align: right;">Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two decimal places</td>
+<td>{:.2d}</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>Right fill 20 spaces</td>
+<td>{:&lt;20}</td>
+<td style="text-align: center;">N</td>
+<td style="text-align: right;">24</td>
+</tr>
+</tbody>
+</table></section>
+</section>
+
+
+    </div>
+      
+  </div>
+</div>
+<footer class="footer">
+  <div class="container">
+    <p class="pull-right">
+      <a href="#">Back to top</a>
+      
+    </p>
+    <p>
+        &copy; Copyright 2025, Jeff Watkins. Version: 0.0.5.<br/>
+      Created using <a href="http://sphinx-doc.org/">Sphinx</a> 7.3.7.<br/>
+    </p>
+  </div>
+</footer>
+  </body>
+</html>

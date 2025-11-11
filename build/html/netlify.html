@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Netlify &#8212; Documentation  documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/bootstrap-sphinx.css?v=4468db6d" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=c0f4ece3" />
+    <script src="_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <link rel="icon" href="_static/favicon.ico"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Jupyter-Sphinx" href="jupyter_sphinx.html" />
+    <link rel="prev" title="Sphinx" href="sphinx.html" />
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1'>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script type="text/javascript" src="_static/js/jquery-1.12.4.min.js"></script>
+<script type="text/javascript" src="_static/js/jquery-fix.js"></script>
+<script type="text/javascript" src="_static/bootstrap-3.4.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="_static/bootstrap-sphinx.js"></script>
+
+  </head><body>
+
+  <div id="navbar" class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+        <!-- .btn-navbar is used as the toggle for collapsed navbar content -->
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".nav-collapse">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">
+          Documentation</a>
+        <span class="navbar-text navbar-version pull-left"><b></b></span>
+      </div>
+
+        <div class="collapse navbar-collapse nav-collapse">
+          <ul class="nav navbar-nav">
+            
+            
+              <li class="dropdown globaltoc-container">
+  <a role="button"
+     id="dLabelGlobalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="index.html">Site <b class="caret"></b></a>
+  <ul class="dropdown-menu globaltoc"
+      role="menu"
+      aria-labelledby="dLabelGlobalToc"><p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="sphinx.html">Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sphinx.html#basic-conf-py">Basic conf.py</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Netlify</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyter_sphinx.html">Jupyter-Sphinx</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rest_text.html">Restructured Text</a></li>
+<li class="toctree-l1"><a class="reference internal" href="markdown.html">Markdown</a></li>
+<li class="toctree-l1"><a class="reference internal" href="latex.html">LaTeX</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jekyll.html">Jekyll Utilities</a></li>
+</ul>
+</ul>
+</li>
+              
+                <li class="dropdown">
+  <a role="button"
+     id="dLabelLocalToc"
+     data-toggle="dropdown"
+     data-target="#"
+     href="#">Page <b class="caret"></b></a>
+  <ul class="dropdown-menu localtoc"
+      role="menu"
+      aria-labelledby="dLabelLocalToc"><ul>
+<li><a class="reference internal" href="#">Netlify</a><ul>
+<li><a class="reference internal" href="#create-documentation">Create documentation</a><ul>
+<li><a class="reference internal" href="#conf-py">conf.py</a></li>
+<li><a class="reference internal" href="#index-rst">index.rst</a></li>
+<li><a class="reference internal" href="#css">css</a></li>
+<li><a class="reference internal" href="#favicon">Favicon</a></li>
+<li><a class="reference internal" href="#git">Git</a></li>
+<li><a class="reference internal" href="#on-netlify">On Netlify</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</ul>
+</li>
+              
+            
+            
+              
+                
+  <li>
+    <a href="sphinx.html" title="Previous Chapter: Sphinx"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Sphinx</span>
+    </a>
+  </li>
+  <li>
+    <a href="jupyter_sphinx.html" title="Next Chapter: Jupyter-Sphinx"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">Jupyter-Sphinx &raquo;</span>
+    </a>
+  </li>
+              
+            
+            
+            
+            
+              <li class="hidden-sm">
+<div id="sourcelink">
+  <a href="_sources/netlify.md.txt"
+     rel="nofollow">Source</a>
+</div></li>
+            
+          </ul>
+
+          
+            
+<form class="navbar-form navbar-right" action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+          
+        </div>
+    </div>
+  </div>
+
+<div class="container">
+  <div class="row">
+      <div class="col-md-3">
+        <div id="sidebar" class="bs-sidenav" role="complementary"><ul>
+<li><a class="reference internal" href="#">Netlify</a><ul>
+<li><a class="reference internal" href="#create-documentation">Create documentation</a><ul>
+<li><a class="reference internal" href="#conf-py">conf.py</a></li>
+<li><a class="reference internal" href="#index-rst">index.rst</a></li>
+<li><a class="reference internal" href="#css">css</a></li>
+<li><a class="reference internal" href="#favicon">Favicon</a></li>
+<li><a class="reference internal" href="#git">Git</a></li>
+<li><a class="reference internal" href="#on-netlify">On Netlify</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  <li>
+    <a href="sphinx.html" title="Previous Chapter: Sphinx"><span class="glyphicon glyphicon-chevron-left visible-sm"></span><span class="hidden-sm hidden-tablet">&laquo; Sphinx</span>
+    </a>
+  </li>
+  <li>
+    <a href="jupyter_sphinx.html" title="Next Chapter: Jupyter-Sphinx"><span class="glyphicon glyphicon-chevron-right visible-sm"></span><span class="hidden-sm hidden-tablet">Jupyter-Sphinx &raquo;</span>
+    </a>
+  </li>
+<div id="sourcelink">
+  <a href="_sources/netlify.md.txt"
+     rel="nofollow">Source</a>
+</div>
+<form action="search.html" method="get">
+ <div class="form-group">
+  <input type="text" name="q" class="form-control" placeholder="Search" />
+ </div>
+  <input type="hidden" name="check_keywords" value="yes" />
+  <input type="hidden" name="area" value="default" />
+</form>
+        </div>
+      </div>
+    <div class="body col-md-9 content" role="main">
+      
+  <section id="netlify">
+<h1>Netlify<a class="headerlink" href="#netlify" title="Link to this heading">¶</a></h1>
+<section id="create-documentation">
+<h2>Create documentation<a class="headerlink" href="#create-documentation" title="Link to this heading">¶</a></h2>
+<p>Create a folder for the site</p>
+<p>In the folder:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pyenv<span class="w"> </span>activate<span class="w"> </span>docs
+</pre></div>
+</div>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sphinx-quickstart
+</pre></div>
+</div>
+<section id="conf-py">
+<h3>conf.py<a class="headerlink" href="#conf-py" title="Link to this heading">¶</a></h3>
+<p>Overwrite <em>conf.py</em></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">recommonmark.parser</span> <span class="kn">import</span> <span class="n">CommonMarkParser</span>
+<span class="kn">import</span> <span class="nn">sphinx_bootstrap_theme</span>
+<span class="kn">import</span> <span class="nn">os</span><span class="o">,</span> <span class="nn">re</span>
+<span class="kn">import</span> <span class="nn">clipboard</span>
+<span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span>
+<span class="c1"># -- Project information -----------------------------------------------------</span>
+
+<span class="n">project</span> <span class="o">=</span> <span class="s1">&#39;&lt;project name&gt;&#39;</span>
+<span class="n">copyright</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s2">&quot;%Y&quot;</span><span class="p">)</span><span class="si">}</span><span class="s1">, Jeff Watkins&#39;</span>
+<span class="n">author</span> <span class="o">=</span> <span class="s1">&#39;Jeff Watkins&#39;</span>
+<span class="n">html_favicon</span> <span class="o">=</span> <span class="s1">&#39;favicon.ico&#39;</span>
+
+
+<span class="c1"># -- General configuration ---------------------------------------------------</span>
+
+<span class="n">html_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">sep</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="s1">&#39;build&#39;</span><span class="p">,</span> <span class="s1">&#39;html&#39;</span><span class="p">,</span> <span class="s1">&#39;index.html&#39;</span><span class="p">])</span>
+<span class="n">local_index_page</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;source&#39;</span><span class="p">,</span> <span class="n">html_path</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="nb">len</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">)</span>
+<span class="n">clipboard</span><span class="o">.</span><span class="n">copy</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="nb">len</span><span class="p">(</span><span class="n">local_index_page</span><span class="p">))</span>
+<span class="n">html_favicon</span> <span class="o">=</span> <span class="s1">&#39;favicon.ico&#39;</span>
+
+<span class="n">extensions</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;recommonmark&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;sphinx_markdown_tables&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;sphinx_copybutton&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">source_parsers</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;.md&#39;</span><span class="p">:</span> <span class="s1">&#39;recommonmark.parser.CommonMarkParser&#39;</span><span class="p">,}</span>
+<span class="n">source_suffix</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">&#39;.rst&#39;</span><span class="p">:</span> <span class="s1">&#39;restructuredtext&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;.txt&#39;</span><span class="p">:</span> <span class="s1">&#39;markdown&#39;</span><span class="p">,</span>
+    <span class="s1">&#39;.md&#39;</span><span class="p">:</span> <span class="s1">&#39;markdown&#39;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="n">numfig</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">exclude_patterns</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="c1"># -- Options for HTML output -------------------------------------------------</span>
+
+<span class="n">html_theme</span> <span class="o">=</span> <span class="s1">&#39;bootstrap&#39;</span>
+<span class="n">html_theme_path</span> <span class="o">=</span> <span class="n">sphinx_bootstrap_theme</span><span class="o">.</span><span class="n">get_html_theme_path</span><span class="p">()</span>
+
+<span class="n">html_static_path</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;_static&#39;</span><span class="p">]</span>
+
+<span class="n">html_css_files</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">&#39;css/custom.css&#39;</span><span class="p">,</span>
+<span class="p">]</span>
+</pre></div>
+</div>
+</section>
+<section id="index-rst">
+<h3>index.rst<a class="headerlink" href="#index-rst" title="Link to this heading">¶</a></h3>
+<p>Overwrite *index.rst”</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&lt;Title&gt;
+<span class="o">=======</span>
+
+..<span class="w"> </span>toctree::
+<span class="w">   </span>:maxdepth:<span class="w"> </span><span class="m">1</span>
+<span class="w">   </span>:caption:<span class="w"> </span>Contents:
+
+<span class="w">   </span>introduction
+</pre></div>
+</div>
+</section>
+<section id="css">
+<h3>css<a class="headerlink" href="#css" title="Link to this heading">¶</a></h3>
+<p>Create <em><project>/build/html/_static/css/custom.css</em></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>h1<span class="w"> </span><span class="o">{</span>
+<span class="w">    </span>font-size:<span class="w"> </span>28px<span class="p">;</span>
+<span class="w">    </span>color:<span class="w"> </span>green<span class="p">;</span>
+<span class="o">}</span>
+
+h2<span class="w"> </span><span class="o">{</span>
+<span class="w">    </span>font-size:<span class="w"> </span>22px<span class="p">;</span>
+<span class="w">    </span>color:<span class="w"> </span>green<span class="p">;</span>
+<span class="o">}</span>
+
+h3<span class="w"> </span><span class="o">{</span>
+<span class="w">    </span>font-size:<span class="w"> </span>18px<span class="p">;</span>
+<span class="w">    </span>color:<span class="w"> </span>green<span class="p">;</span>
+<span class="o">}</span>
+
+a<span class="w"> </span><span class="o">{</span>
+<span class="w">    </span>color:<span class="w"> </span>darkgreen<span class="p">;</span>
+<span class="o">}</span>
+</pre></div>
+</div>
+</section>
+<section id="favicon">
+<h3>Favicon<a class="headerlink" href="#favicon" title="Link to this heading">¶</a></h3>
+<p>Create <em>favicon.ico</em> in <em>source</em></p>
+</section>
+<section id="git">
+<h3>Git<a class="headerlink" href="#git" title="Link to this heading">¶</a></h3>
+<p>Add <em>.gitignore</em></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># sphinx build folder</span>
+_build
+
+<span class="c1"># Compiled source #</span>
+<span class="c1">###################</span>
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+<span class="c1"># Packages #</span>
+<span class="c1">############</span>
+<span class="c1"># it&#39;s better to unpack these files and commit the raw source</span>
+<span class="c1"># git has its own built in compression methods</span>
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+<span class="c1"># Logs and databases #</span>
+<span class="c1">######################</span>
+*.log
+*.sql
+*.sqlite
+
+<span class="c1"># OS generated files #</span>
+<span class="c1">######################</span>
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
+
+<span class="c1"># Editor backup files #</span>
+<span class="c1">#######################</span>
+*~
+</pre></div>
+</div>
+<p>Create Bitbucket project</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>gitinit
+</pre></div>
+</div>
+</section>
+<section id="on-netlify">
+<h3>On Netlify<a class="headerlink" href="#on-netlify" title="Link to this heading">¶</a></h3>
+<p>Click on <em>Add new site</em> &gt; <em>Import existing project</em> &gt; <em>Bitbucket</em></p>
+<p>Select repository</p>
+<p>Select name</p>
+<p>Base directory: /
+Publich directory: /build/html</p>
+</section>
+</section>
+</section>
+
+
+    </div>
+      
+  </div>
+</div>
+<footer class="footer">
+  <div class="container">
+    <p class="pull-right">
+      <a href="#">Back to top</a>
+      
+    </p>
+    <p>
+        &copy; Copyright 2025, Jeff Watkins. Version: 0.0.5.<br/>
+      Created using <a href="http://sphinx-doc.org/">Sphinx</a> 7.3.7.<br/>
+    </p>
+  </div>
+</footer>
+  </body>
+</html>
